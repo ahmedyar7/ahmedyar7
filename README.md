@@ -34,6 +34,6 @@ Currently diving deep into the bridge between human logic and machine execution:
     <a href="mailto:ahmedyar.info@gmail.com">Email</a> • 
     <a href="https://linkedin.com/in/ahmedyar7">LinkedIn</a> • 
     <a href="https://medium.com/@ahmedyar7">Medium</a> • 
-    <a href="https://ahmedyar.vercel.app">Portfolio</a>
+    <!-- <a href="https://ahmedyar.vercel.app">Portfolio</a> -->
   </p>
 </div>
