@@ -1,21 +1,43 @@
 <div align="center">
   <h1>Ahmed Yar</h1>
-  <p><i>Senior Year Computer Science</i></p>
+  <p><i>Senior Year Computer Science @ NUST · AI/ML & Systems</i></p>
 </div>
 
-## 🧠 Background
+## Background
 
-I am a Computer Science student based in Quetta, Pakistan, navigating the intersection of **Artificial Intelligence** and **low-level systems**. I thrive in deep-work environments building scalable architectures, training neural networks, and exploring how code interacts with the machine at its core, and some time like to dive into the classic form of problem solving at [Leetcode](https://leetcode.com/u/ahmedyar7/) and won the Bronze Medal at Digital Pakistan Speed Programming Competition 2025 and won 3rd Position in University level Competition.
+I am a Computer Science student at **NUST**, based in Quetta, Pakistan, working at the intersection of **Artificial Intelligence** and **low-level systems**. I enjoy deep work: training neural networks, building agentic AI pipelines, and exploring how code interacts with the machine at its core. I also enjoy classic problem solving on [LeetCode](https://leetcode.com/u/ahmedyar7/) (100+ problems solved).
 
-## 🔭 Current Focus
-
-Currently diving deep into the bridge between human logic and machine execution:
+## Current Focus
 
 - **Systems Engineering:** Compiler Construction, Parallel & Distributed Computing
-- **Artificial Intelligence:** Deep Learning, Computer Vision, RAG architectures
-- **Data Engineering:** Big Data Analytics, Federated Learning
+- **Artificial Intelligence:** Deep Learning, Computer Vision, RAG & Agentic Architectures
+- **Modelling & Simulations:** Geospatial ML, Remote Sensing, Reinforcement Learning
 
-## 🛠️ Tech Stack
+## Featured Projects
+
+| Project                                                | Highlights                                                                                                                                     | Stack                               |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| **MarsWalk**: Mars Rover Terrain Segmentation          | DeepLabV3+ on NASA JPL's AI4Mars dataset; **0.715 mean IoU** and 0.913 IoU on sand for Curiosity rover imagery (vs. 0.128 all-soil baseline) | PyTorch · DeepLabV3+ · Gradio       |
+| **FloodSense-PK**: National Flood Intelligence System  | Flood early-warning platform fusing Sentinel-1 SAR, Landsat & live river data; U-Net (ResNet34) on Sen1Floods11; four-agent RAG pipeline     | PyTorch · FastAPI · React · Qdrant  |
+| **NetFlare**: Real-Time Cyber-Attack Visualization     | Live threat map streaming malicious IPs (AbuseIPDB) onto a 3D globe via MaxMind GeoLite2; WebSocket broadcast with SQLite caching             | React · FastAPI · WebSocket · SQLite |
+| **Snake Game AI**: Deep Q-Learning                     | Autonomous DQN agent; mean score improved from 5 to 80 over 1,000+ episodes, high score 120+                                                   | Python · PyTorch · Pygame           |
+
+## Achievements
+
+- **1st Place (International)**, VoltHacks '26
+- **3rd Place (International) & Top Team from Asia**, Next Byte Hacks V3
+- **2nd Place & Top Balochistan Team**, GDG BuildNEXT '26
+- **5th Nationwide & Top Balochistan Team**, GDG Innovators Challenge '26
+- **Global Nominee**, NASA Space Apps Challenge '26
+- **Bronze Medalist**, Digital Pakistan Speed Programming Competition '25
+- **NUST High Achiever** '25
+
+## Experience
+
+**Tech Intern**, Defence Housing Authority (DHA), Quetta · _Jul 2025 – Sep 2025_
+Maintained enterprise data center infrastructure at 99.9% uptime; configured network architecture and security monitoring.
+
+## Tech Stack
 
 | Category              | Technologies                                                      |
 | --------------------- | ----------------------------------------------------------------- |
@@ -27,13 +49,18 @@ Currently diving deep into the bridge between human logic and machine execution:
 | **Databases**         | PostgreSQL · MongoDB · Redis · Neo4j · Firebase · SQLite          |
 | **Tooling & DevOps**  | Git · GitHub · Linux · Docker · Postman · Selenium                |
 
+## Certifications
+
+DeepLearning.AI (RAG, CNN, NLP) · Google Cybersecurity Specialization · IBM Machine Learning
+
 ---
 
 <div align="center">
   <p>
-    <a href="mailto:ahmedyar.info@gmail.com">Email</a> • 
-    <a href="https://linkedin.com/in/ahmedyar7">LinkedIn</a> • 
-    <a href="https://medium.com/@ahmedyar7">Medium</a> • 
-    <!-- <a href="https://ahmedyar.vercel.app">Portfolio</a> -->
+    <a href="https://ahmedyar7.vercel.app">Portfolio</a> •
+    <a href="mailto:ahmedyar.info@gmail.com">Email</a> •
+    <a href="https://linkedin.com/in/ahmedyar7">LinkedIn</a> •
+    <a href="https://medium.com/@ahmedyar7">Medium</a> •
+    <a href="https://leetcode.com/u/ahmedyar7/">LeetCode</a>
   </p>
 </div>
