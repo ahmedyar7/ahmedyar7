@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="image.png">
+  <img src="/image copy.png">
 </div>
 
 <div align="center">
