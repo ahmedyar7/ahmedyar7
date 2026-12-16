@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="cover.jpg">
+</div>
+
+<div align="center">
   <h1>Ahmed Yar</h1>
   <p><i>Senior Year Computer Science @ NUST · AI/ML & Systems</i></p>
 </div>
