@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="cover.jpg">
+  <img src="image.png">
 </div>
 
 <div align="center">
