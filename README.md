@@ -17,10 +17,10 @@ I am a Computer Science student at **NUST**, based in Quetta, Pakistan, working 
 
 | Project                                                | Highlights                                                                                                                                     | Stack                               |
 | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| **MarsWalk**: Mars Rover Terrain Segmentation          | DeepLabV3+ on NASA JPL's AI4Mars dataset; **0.715 mean IoU** and 0.913 IoU on sand for Curiosity rover imagery (vs. 0.128 all-soil baseline) | PyTorch · DeepLabV3+ · Gradio       |
-| **FloodSense-PK**: National Flood Intelligence System  | Flood early-warning platform fusing Sentinel-1 SAR, Landsat & live river data; U-Net (ResNet34) on Sen1Floods11; four-agent RAG pipeline     | PyTorch · FastAPI · React · Qdrant  |
-| **NetFlare**: Real-Time Cyber-Attack Visualization     | Live threat map streaming malicious IPs (AbuseIPDB) onto a 3D globe via MaxMind GeoLite2; WebSocket broadcast with SQLite caching             | React · FastAPI · WebSocket · SQLite |
-| **Snake Game AI**: Deep Q-Learning                     | Autonomous DQN agent; mean score improved from 5 to 80 over 1,000+ episodes, high score 120+                                                   | Python · PyTorch · Pygame           |
+| **[MarsWalk](https://github.com/ahmedyar7/MarsWalk)**: Mars Rover Terrain Segmentation ([Live](https://ahmedyar7.github.io/MarsWalk/)) | DeepLabV3+ on NASA JPL's AI4Mars dataset; **0.715 mean IoU** and 0.913 IoU on sand for Curiosity rover imagery (vs. 0.128 all-soil baseline) | PyTorch · DeepLabV3+ · Gradio       |
+| **[FloodSense-PK](https://github.com/ahmedyar7/FloodSense-PK-RealTime-Flood-Detection-Sentinel1-UNet-new)**: National Flood Intelligence System ([Live](https://floodsense-pk.streamlit.app/)) | Flood early-warning platform fusing Sentinel-1 SAR, Landsat & live river data; U-Net (ResNet34) on Sen1Floods11; four-agent RAG pipeline     | PyTorch · FastAPI · React · Qdrant  |
+| **[NetFlare](https://github.com/ahmedyar7/NetFlare)**: Real-Time Cyber-Attack Visualization ([Demo](https://youtu.be/PDNFF2imh3U)) | Live threat map streaming malicious IPs (AbuseIPDB) onto a 3D globe via MaxMind GeoLite2; WebSocket broadcast with SQLite caching             | React · FastAPI · WebSocket · SQLite |
+| **[Snake Game AI](https://github.com/ahmedyar7/Snake-Game-AI)**: Deep Q-Learning | Autonomous DQN agent; mean score improved from 5 to 80 over 1,000+ episodes, high score 120+                                                   | Python · PyTorch · Pygame           |
 
 ## Achievements
 
@@ -58,6 +58,7 @@ DeepLearning.AI (RAG, CNN, NLP) · Google Cybersecurity Specialization · IBM Ma
 <div align="center">
   <p>
     <a href="https://ahmedyar7.vercel.app">Portfolio</a> •
+    <a href="https://github.com/ahmedyar7?tab=repositories">All Projects</a> •
     <a href="mailto:ahmedyar.info@gmail.com">Email</a> •
     <a href="https://linkedin.com/in/ahmedyar7">LinkedIn</a> •
     <a href="https://medium.com/@ahmedyar7">Medium</a> •
